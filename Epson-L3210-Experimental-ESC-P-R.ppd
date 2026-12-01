@@ -1,0 +1,57 @@
+*PPD-Adobe: "4.3"
+*FormatVersion: "4.3"
+*FileVersion: "0.1"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "EPL3210.PPD"
+*Manufacturer: "Epson"
+*Product: "(Epson EcoTank L3210)"
+*ModelName: "Epson EcoTank L3210"
+*NickName: "Epson EcoTank L3210 - Experimental ESC/P-R"
+*ShortNickName: "Epson L3210"
+*PSVersion: "(3010.000) 0"
+*LanguageLevel: "3"
+*ColorDevice: True
+*DefaultColorSpace: RGB
+*FileSystem: False
+*Throughput: "10"
+*LandscapeOrientation: Plus90
+*TTRasterizer: Type42
+*cupsVersion: 2.0
+*cupsManualCopies: True
+*cupsModelNumber: 0
+*cupsFilter: "application/vnd.cups-raster 0 epson-escpr-wrapper"
+*OpenUI *PageSize/Page Size: PickOne
+*OrderDependency: 10 AnySetup *PageSize
+*DefaultPageSize: A4
+*PageSize A4/A4: "<</PageSize[595 842]>>setpagedevice"
+*PageSize Letter/Letter: "<</PageSize[612 792]>>setpagedevice"
+*PageSize Legal/Legal: "<</PageSize[612 1008]>>setpagedevice"
+*PageSize 4x6/Photo 4 x 6 inch: "<</PageSize[288 432]>>setpagedevice"
+*CloseUI: *PageSize
+*DefaultImageableArea: A4
+*ImageableArea A4: "9 9 586 833"
+*ImageableArea Letter: "9 9 603 783"
+*ImageableArea Legal: "9 9 603 999"
+*ImageableArea 4x6: "9 9 279 423"
+*DefaultPaperDimension: A4
+*PaperDimension A4: "595 842"
+*PaperDimension Letter: "612 792"
+*PaperDimension Legal: "612 1008"
+*PaperDimension 4x6: "288 432"
+*OpenUI *Resolution/Print Quality: PickOne
+*OrderDependency: 10 AnySetup *Resolution
+*DefaultResolution: 360x360dpi
+*Resolution 360x360dpi/360 x 360 dpi: "<</HWResolution[360 360]>>setpagedevice"
+*Resolution 720x720dpi/720 x 720 dpi: "<</HWResolution[720 720]>>setpagedevice"
+*CloseUI: *Resolution
+*OpenUI *ColorModel/Color Mode: PickOne
+*OrderDependency: 10 AnySetup *ColorModel
+*DefaultColorModel: RGB
+*ColorModel RGB/Color: "<</cupsColorSpace 1/cupsBitsPerColor 8/cupsColorOrder 0/cupsCompression 0>>setpagedevice"
+*ColorModel Gray/Grayscale: "<</cupsColorSpace 0/cupsBitsPerColor 8/cupsColorOrder 0/cupsCompression 0>>setpagedevice"
+*CloseUI: *ColorModel
+*% WARNING: experimental generic ESC/P-R PPD, not an Epson-certified L3210 PPD.
+*% The ESC/P-R filter is model-aware; model number 0 is only a placeholder.
+*% This PPD may be accepted by CUPS but fail to print or produce incorrect output.
+*% Use only for a controlled test after confirming epson-escpr-wrapper exists.
