@@ -1,6 +1,6 @@
 *PPD-Adobe: "4.3"
 *FormatVersion: "4.3"
-*FileVersion: "1.0"
+*FileVersion: "1.1"
 *LanguageVersion: English
 *LanguageEncoding: ISOLatin1
 *PCFileName: "EPLX310.PPD"
@@ -28,17 +28,29 @@
 *PageSize Letter/Letter: "<</PageSize[612 792]>>setpagedevice"
 *PageSize Legal/Legal: "<</PageSize[612 1008]>>setpagedevice"
 *PageSize A5/A5: "<</PageSize[420 595]>>setpagedevice"
+*PageSize 5.5x9.5Rotated/Continuous Form 9.5 x 5.5 in (Bill 3-Ply): "<</PageSize[684 396]>>setpagedevice"
 *CloseUI: *PageSize
+*OpenUI *PageRegion/Page Region: PickOne
+*OrderDependency: 10 AnySetup *PageRegion
+*DefaultPageRegion: A4
+*PageRegion A4/A4: "<</PageSize[595 842]>>setpagedevice"
+*PageRegion Letter/Letter: "<</PageSize[612 792]>>setpagedevice"
+*PageRegion Legal/Legal: "<</PageSize[612 1008]>>setpagedevice"
+*PageRegion A5/A5: "<</PageSize[420 595]>>setpagedevice"
+*PageRegion 5.5x9.5Rotated/Continuous Form 9.5 x 5.5 in (Bill 3-Ply): "<</PageSize[684 396]>>setpagedevice"
+*CloseUI: *PageRegion
 *DefaultImageableArea: A4
 *ImageableArea A4: "18 18 577 824"
 *ImageableArea Letter: "18 18 594 774"
 *ImageableArea Legal: "18 18 594 990"
 *ImageableArea A5: "18 18 402 577"
+*ImageableArea 5.5x9.5Rotated: "18 18 666 378"
 *DefaultPaperDimension: A4
 *PaperDimension A4: "595 842"
 *PaperDimension Letter: "612 792"
 *PaperDimension Legal: "612 1008"
 *PaperDimension A5: "420 595"
+*PaperDimension 5.5x9.5Rotated: "684 396"
 *OpenUI *Resolution/Print Quality: PickOne
 *OrderDependency: 10 AnySetup *Resolution
 *DefaultResolution: 120x144dpi
