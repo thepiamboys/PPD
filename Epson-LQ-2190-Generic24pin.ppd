@@ -45,10 +45,8 @@
 *Resolution 180x180dpi/180 x 180 dpi: "<</HWResolution[180 180]>>setpagedevice"
 *Resolution 360x360dpi/360 x 360 dpi: "<</HWResolution[360 360]>>setpagedevice"
 *CloseUI: *Resolution
-*OpenUI *Font/Font: PickOne
 *DefaultFont: Courier
 *Font Courier: Standard "(001.007)" Standard ROM
-*CloseUI: *Font
 *OpenUI *PageRegion/Page Region: PickOne
 *OrderDependency: 10 AnySetup *PageRegion
 *DefaultPageRegion: A4
